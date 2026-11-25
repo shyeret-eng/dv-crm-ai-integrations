@@ -1,5 +1,5 @@
 # Sources
-Updated on November 18, 2026 from the supplied verified CRM changelog for MCP server 1.24.1–1.27.0. It adds list_shift_notes (schedule.read), add_shift_note (schedule.write) and list_card_payments (optional cards.read, admin-only), for 55 tools and 19 scopes. Other role eligibility is carried forward from the prior authoritative production source review. No production source or business records were queried for this update. This public repository contains descriptions, not backend source or its private history.
+Updated on November 24, 2026 from the supplied verified CRM changelog for MCP server 1.27.1–1.29.0. It adds list_task_invites (tasks.read), send_task_invites and cancel_task_invites (optional tasks.invite, admin and manager_sensitive), for 58 tools and 20 scopes. Other role eligibility is carried forward from the prior authoritative production source review. No production source or business records were queried for this update. This public repository contains descriptions, not backend source or its private history.
 
 Official packaging and host references reviewed during foundation work; recheck before installation because host behavior changes:
 

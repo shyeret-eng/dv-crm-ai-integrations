@@ -1,3 +1,9 @@
+## 0.13.0 — 2026-11-24
+- Refresh the supplied CRM AI server 1.27.1–1.29.0 snapshot: 58 tools and 20 scopes. Add list_task_invites (tasks.read) and the optional tasks.invite scope ("Send task invites"; admin and manager_sensitive) with send_task_invites and cancel_task_invites.
+- Document two-step task invite sending and cancelling (preview, explicit yes, confirmationCode), plain tasks only, names only, and invite hours on create_task/update_task; meeting and crew invites stay in the CRM.
+- Note custom items always counting in quote cost, Ignore Rental controlling checked add-ons in the admin P&L, clearer Google reply entries in the activity log, and bookkeeping destination reviews in Needs Attention.
+- Extend synthetic acceptance examples and metadata checks; regenerate matching packages. No production source or live business payloads queried.
+
 # Changelog
 
 ## 0.12.0 — 2026-11-18

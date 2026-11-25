@@ -21,7 +21,8 @@
     "events.create",
     "production.write",
     "events.days",
-    "cards.read"
+    "cards.read",
+    "tasks.invite"
   ],
   "tools": {
     "list_events": "events.read",
@@ -78,7 +79,10 @@
     "remove_event_day": "events.days",
     "list_shift_notes": "schedule.read",
     "add_shift_note": "schedule.write",
-    "list_card_payments": "cards.read"
+    "list_card_payments": "cards.read",
+    "list_task_invites": "tasks.read",
+    "send_task_invites": "tasks.invite",
+    "cancel_task_invites": "tasks.invite"
   },
   "toolKinds": {
     "list_events": "read",
@@ -135,7 +139,10 @@
     "remove_event_day": "scheduleWrite",
     "list_shift_notes": "read",
     "add_shift_note": "scheduleWrite",
-    "list_card_payments": "read"
+    "list_card_payments": "read",
+    "list_task_invites": "read",
+    "send_task_invites": "write",
+    "cancel_task_invites": "write"
   },
   "roleEligibleScopes": {
     "admin": [
@@ -157,7 +164,8 @@
       "events.create",
       "production.write",
       "events.days",
-      "cards.read"
+      "cards.read",
+      "tasks.invite"
     ],
     "manager": [
       "events.read",
@@ -193,7 +201,8 @@
       "labor.finance",
       "schedule.write",
       "production.write",
-      "events.days"
+      "events.days",
+      "tasks.invite"
     ],
     "warehouse_manager": [
       "events.read",
@@ -213,7 +222,7 @@
     ]
   },
   "evidence": {
-    "reviewed": "2026-11-18",
-    "source": "Supplied verified CRM changelog for server 1.24.1–1.27.0: 55 tools and 19 scopes; cards.read is optional and admin-only. Other role eligibility is carried forward from the prior production source review. No production source or live business records were queried for this update."
+    "reviewed": "2026-11-24",
+    "source": "Supplied verified CRM changelog for server 1.27.1-1.29.0: 58 tools and 20 scopes; tasks.invite is optional and limited to roles with the CRM task-management permission (admin, manager_sensitive). Other role eligibility is carried forward from the prior production source review. No production source or live business records were queried for this update."
   }
 }

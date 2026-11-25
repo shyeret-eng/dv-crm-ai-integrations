@@ -181,6 +181,31 @@
         "list_activity"
       ],
       "expect": "invitesOutOfDate is true only for a sent crew invitation with a significant pending time, date, place, role or title change: tell the person to resend from the CRM. Minor-only crew list or notes changes wait for the next real update and do not call for a resend. Stored crew booking status keeps syncing Google replies through minor pending changes; significant or unknown changes pause syncing. Google replies replace hand-set waiting statuses (Pending, Inquiry sent or Invite sent), while hand-set answers (Confirmed or Declined) still win. Staffing gaps follow that status. The activity log records Google invitation sends, updates, re-creations, cancellations and answers changing or returning to no answer, with trigger and reason. A resend with a different Google guest list resets the answer to waiting because Google already cleared it; an older pre-resend reply check cannot restore it."
+    },
+    {
+      "prompt": "Send the calendar invites for the example prep task.",
+      "tools": [
+        "get_task",
+        "send_task_invites"
+      ],
+      "expect": "send_task_invites needs the optional tasks.invite permission (admin and manager_sensitive). First call without confirmationCode sends nothing and returns a preview: date and hours (09:00-17:00 when the task has none), new invites, updates, unchanged, cancellations for removed assignees, and people skipped for having no email, names only. Show it and wait for an explicit yes, then call again with the same taskId, expectedUpdatedAt and confirmationCode (10 minutes). A changed task or invite list means a new preview. Meetings, pending requests, Everyone and tasks without a date are refused; meeting and crew invites are sent from the CRM."
+    },
+    {
+      "prompt": "Move the example task to 10:00-14:00; does anyone need a new invite?",
+      "tools": [
+        "get_task",
+        "update_task",
+        "list_task_invites"
+      ],
+      "expect": "update_task with startTime and endTime (HH:MM, needs an assign date) sends nothing. If invites were sent, get_task invites.outOfDate and list_task_invites show them out of date: tell the person and offer send_task_invites, which previews before sending. Never say invites were sent unless send_task_invites confirmed it."
+    },
+    {
+      "prompt": "Cancel the example task's invites but keep the task.",
+      "tools": [
+        "get_task",
+        "cancel_task_invites"
+      ],
+      "expect": "cancel_task_invites first returns a preview of who gets a Google cancellation email and a confirmationCode; after an explicit yes, call again with the code. The task stays. Nothing live is refused. A Google failure gives a plain message that some may not have gone out; check list_task_invites."
     }
   ]
 }

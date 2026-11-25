@@ -36,7 +36,7 @@ def build():
                 write_json(package/'.mcp.json',{'mcpServers':{'dv-crm':{'type':'http','url':cfg['endpoint']}}})
             else:
                 write_json(package/'gemini-extension.json',{'name':'dv-crm','version':ver,'description':metadata['description'],'contextFileName':'GEMINI.md','mcpServers':{'dv-crm':{'httpUrl':cfg['endpoint']}}})
-                (package/'GEMINI.md').write_text('For Dynamic Vision CRM requests, use the bundled dv-crm skill. Discover caller-permitted schemas; use requested deployed writes with optimistic concurrency. Never send messages or activate/confirm quotes.\n')
+                (package/'GEMINI.md').write_text('For Dynamic Vision CRM requests, use the bundled dv-crm skill. Discover caller-permitted schemas; use requested deployed writes with optimistic concurrency. Never send messages or activate/confirm quotes; send task calendar invites only after an explicit yes to the preview.\n')
             archive(package,base/(platform+'-'+ver+'.zip'))
         archive(ROOT/'skills/dv-crm',base/('skill-'+ver+'.zip'))
         write_json(base/'release-index.json',{'version':ver,'status':'local-review-candidate','schemaSha256':hashlib.sha256((ROOT/'config/plugin.schema.json').read_bytes()).hexdigest(),'sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(base.glob('*.zip'))}})
