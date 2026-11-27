@@ -222,7 +222,7 @@
     ]
   },
   "evidence": {
-    "reviewed": "2026-11-24",
-    "source": "Supplied verified CRM changelog for server 1.27.1-1.29.0: 58 tools and 20 scopes; tasks.invite is optional and limited to roles with the CRM task-management permission (admin, manager_sensitive). Other role eligibility is carried forward from the prior production source review. No production source or live business records were queried for this update."
+    "reviewed": "2026-11-26",
+    "source": "Supplied verified CRM changelog for server 1.27.1-1.29.3 (1.29.2-1.29.3 add no tools or scopes): 58 tools and 20 scopes; tasks.invite is optional and limited to roles with the CRM task-management permission (admin, manager_sensitive). Other role eligibility is carried forward from the prior production source review. No production source or live business records were queried for this update."
   }
 }

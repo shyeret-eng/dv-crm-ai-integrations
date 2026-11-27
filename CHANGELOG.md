@@ -1,3 +1,9 @@
+## 0.13.1 — 2026-11-26
+- Refresh the supplied CRM AI server 1.29.2–1.29.3 snapshot: 58 tools, 20 scopes and role eligibility unchanged; no new tools. Server 1.29.1 was not released.
+- 1.29.2: new quote versions and additional parts keep the source quote's section and line order; get_quote returns the saved line order inside each section, including General.
+- 1.29.3: the CRM's new Equipment Schedule shows one item across events and can change several events' reservation dates at once with the same reservation rules, so equipment and availability reads keep their shape. Activity names the Equipment Schedule as the place of the change, and reservation-date entries show the quote's name instead of a short id. Reservation dates stay CRM-only.
+- No production source or live business payloads queried.
+
 ## 0.13.0 — 2026-11-24
 - Refresh the supplied CRM AI server 1.27.1–1.29.0 snapshot: 58 tools and 20 scopes. Add list_task_invites (tasks.read) and the optional tasks.invite scope ("Send task invites"; admin and manager_sensitive) with send_task_invites and cancel_task_invites.
 - Document two-step task invite sending and cancelling (preview, explicit yes, confirmationCode), plain tasks only, names only, and invite hours on create_task/update_task; meeting and crew invites stay in the CRM.
