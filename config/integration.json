@@ -82,7 +82,8 @@
     "list_card_payments": "cards.read",
     "list_task_invites": "tasks.read",
     "send_task_invites": "tasks.invite",
-    "cancel_task_invites": "tasks.invite"
+    "cancel_task_invites": "tasks.invite",
+    "get_food_requirements": "schedule.read"
   },
   "toolKinds": {
     "list_events": "read",
@@ -142,7 +143,8 @@
     "list_card_payments": "read",
     "list_task_invites": "read",
     "send_task_invites": "write",
-    "cancel_task_invites": "write"
+    "cancel_task_invites": "write",
+    "get_food_requirements": "read"
   },
   "roleEligibleScopes": {
     "admin": [
@@ -222,7 +224,7 @@
     ]
   },
   "evidence": {
-    "reviewed": "2026-11-26",
-    "source": "Supplied verified CRM changelog for server 1.27.1-1.29.3 (1.29.2-1.29.3 add no tools or scopes): 58 tools and 20 scopes; tasks.invite is optional and limited to roles with the CRM task-management permission (admin, manager_sensitive). Other role eligibility is carried forward from the prior production source review. No production source or live business records were queried for this update."
+    "reviewed": "2026-12-03",
+    "source": "CRM source review of the server 1.29.4-1.30.1 changelog and tool registry: 59 tools and 20 scopes; get_food_requirements is a read under schedule.read. Other role eligibility is carried forward from the prior production source review. No live business records were queried for this update."
   }
 }

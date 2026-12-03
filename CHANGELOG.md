@@ -1,3 +1,9 @@
+## 0.14.0 — 2026-12-03
+- Refresh the CRM AI server 1.29.4–1.30.1 snapshot: 59 tools and 20 scopes; role eligibility unchanged and no new permission.
+- 1.30.0: add get_food_requirements (schedule.read): meals, delivery addresses, food notes, dietary needs, warnings and a PDF link behind CRM sign-in. It orders nothing; each order needs the person's explicit yes.
+- 1.29.4: day moves ask only already contacted crew to reconfirm. 1.29.5: no duplicate WhatsApp replies in the activity log. 1.30.1: production schedule changes check reserved equipment only when they move the event's equipment dates.
+- No live business payloads queried.
+
 ## 0.13.1 — 2026-11-26
 - Refresh the supplied CRM AI server 1.29.2–1.29.3 snapshot: 58 tools, 20 scopes and role eligibility unchanged; no new tools. Server 1.29.1 was not released.
 - 1.29.2: new quote versions and additional parts keep the source quote's section and line order; get_quote returns the saved line order inside each section, including General.

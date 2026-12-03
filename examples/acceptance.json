@@ -206,6 +206,13 @@
         "cancel_task_invites"
       ],
       "expect": "cancel_task_invites first returns a preview of who gets a Google cancellation email and a confirmationCode; after an explicit yes, call again with the code. The task stays. Nothing live is refused. A Google failure gives a plain message that some may not have gone out; check list_task_invites."
+    },
+    {
+      "prompt": "What food do we need for the example event, and can you order it?",
+      "tools": [
+        "get_food_requirements"
+      ],
+      "expect": "Reads every page (nextAfterRowId until null). Reports meals per break, delivery address and time, dietary needs, people with nothing on file and every warning. Unknown is never read as no restrictions. The tool orders nothing: show items, quantities, address, time and total cost and wait for an explicit yes for that order. Give pdfUrl without fetching it; it needs a CRM sign-in."
     }
   ]
 }

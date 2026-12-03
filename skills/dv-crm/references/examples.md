@@ -35,6 +35,8 @@ Every name, ID, date and amount here is fictional. Use live lookup IDs, never th
 | Which example company cards need payment? | list_card_payments (admin with cards.read); say warnings first, then returned status and stillDue; never make a payment |
 | Does Example Business Card 0000 need payment with a $200 statement and $0 bank minimum? | list_card_payments; follow Cash Flow: zero minimum means Paid/nothing required now, not proof a payment was made; never guess a missing bank due date |
 | Why is the example crew slot waiting after a resend? | get_event_schedule and list_staffing_gaps; admins can read list_activity for Google invite triggers/reasons; a different Google guest list resets the answer to waiting, and an older reply check cannot restore it |
+| What food do we need for Demo Summit? | get_food_requirements; follow nextAfterRowId until null; report meals, addresses, dietary needs and every warning; unknown is not unrestricted; give pdfUrl (CRM sign-in) |
+| Order lunch for Demo Summit | get_food_requirements (all pages) → ask about unclear needs → show items, quantities, delivery address and time, and total cost → explicit yes for that order; the CRM tool itself orders nothing |
 | Send the Demo task's calendar invites | get_task → send_task_invites without a code → show the preview (hours, new, updated, unchanged, cancellations, skipped) → explicit yes → same call with taskId, expectedUpdatedAt and the code; meetings are sent from the CRM |
 | Who replied to the Demo task invite? | list_task_invites; names and replies only, never addresses |
 | Move the Demo task to 10:00 to 14:00 | get_task → update_task with startTime and endTime; if invites were sent, say they are out of date and offer send_task_invites |

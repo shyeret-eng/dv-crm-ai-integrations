@@ -1,5 +1,5 @@
 # Sources
-Updated on November 26, 2026 from the supplied verified CRM changelog for MCP server 1.27.1–1.29.3 (1.29.2 and 1.29.3 add no tools or scopes). It adds list_task_invites (tasks.read), send_task_invites and cancel_task_invites (optional tasks.invite, admin and manager_sensitive), for 58 tools and 20 scopes. Other role eligibility is carried forward from the prior authoritative production source review. No production source or business records were queried for this update. This public repository contains descriptions, not backend source or its private history.
+Updated on December 3, 2026 from the CRM changelog and tool registry for MCP server 1.29.4–1.30.1. It adds get_food_requirements (schedule.read), for 59 tools and 20 scopes. Other role eligibility is carried forward from the prior production source review. No business records were queried for this update. This public repository contains descriptions, not backend source or its private history.
 
 Official packaging and host references reviewed during foundation work; recheck before installation because host behavior changes:
 
