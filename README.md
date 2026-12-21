@@ -1,9 +1,9 @@
 # Dynamic Vision CRM · AI integrations
-Connect your AI to Dynamic Vision CRM and use the same short workflow across clients. This public repository contains setup guides, a canonical skill, synthetic examples, and local review packages. **Version 0.14.0 · updated December 3, 2026 (CRM AI server 1.30.1).**
+Connect your AI to Dynamic Vision CRM. This public repository contains setup guides, a short canonical skill, synthetic examples, and local review packages. **Version 0.15.0 · updated December 21, 2026.**
 
-Your connection uses your own CRM permissions. This repository grants no access. Current capabilities include event/task lookup and permitted writes, task edit requests and approvals, inventory availability, Needs Attention, schedules, staffing gaps and available crew, shift and crew/labor company changes, internal shift notes, food requirements (read only; the AI must get your yes before any order), shift groups (admins and managers create, change and delete; deleting asks first), equipment sources, production schedule (everyone reads; admins and managers add, change and remove rows), labor budget, clients, quote reading (profit for admins) draft quote building/editing/removal/restore, and (admins only for now) creating events for an existing client and venue. Activity history and card payment reads are admin-only. Card payment reads never pay or change anything; returned warnings come first. Finalize quotes yourself in the CRM; AI never activates, confirms, or sends them, and never sends crew invites. Task calendar invites (plain tasks) can be sent, updated or cancelled only after the AI shows who would get them and you say yes. A new event starts as Created and is never confirmed or sent to clients or crew. Previewed actions (removals including production schedule rows, approvals, over-allocation, time-off overrides, event creation) always show the preview and wait for your yes.
+Your connection uses your own CRM permissions. This repository grants no access. What your AI can do, and the step-by-step guide it follows for each kind of work, come live from the CRM: ask “What's new, and what can my connection do?” (`get_whats_new`), and the AI reads the CRM's current guide before it starts (`get_skill`). Nothing about capabilities is copied here, so this hub does not need an update when the CRM changes.
 
-New permissions (equipment.write, schedule.write, labor.finance, equipment.read, events.create, production.write, events.days, cards.read, tasks.invite) are turned on in Edit permissions below, with no reconnect. Permissions are grouped; use "Turn on everything my role allows", look for the "New" badge or the "N more permissions available" note on a connection, and save. Ticking a Change permission also ticks the See it needs. The optional "See card payments" permission (cards.read) is in the Admin group beside activity.read; only admins can enable it. The optional "Send task invites" permission (tasks.invite) is in the Tasks group, for roles that manage tasks.
+New permissions are turned on in CRM **My Preferences → AI Connections → Edit permissions**, with no reconnect: use "Turn on everything my role allows" or tick the ones marked "New", then save and refresh your AI app.
 
 ## Get started
 
@@ -13,7 +13,7 @@ New permissions (equipment.write, schedule.write, labor.finance, equipment.read,
 
 When guiding teammates, give one plain-language action at a time and label inputs they need to copy. Sign-in and consent remain manual. [Copy-paste connection prompt](docs/chatgpt-onboarding.md#short-repository-reread-prompt).
 
-See the [role/tool matrix](skills/dv-crm/references/capabilities.md), [draft quote workflow](skills/dv-crm/references/quotes.md), [synthetic examples](skills/dv-crm/references/examples.md), and [canonical skill](skills/dv-crm/SKILL.md).
+See the [canonical skill](skills/dv-crm/SKILL.md) and [permissions and refresh](skills/dv-crm/references/permissions.md).
 
 ## Packages and checks
 

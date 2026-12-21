@@ -1,3 +1,8 @@
+## 0.15.0 — 2026-12-21
+- Cut the hub to setup only. Capabilities and workflow guides now come live from the CRM (server 1.31.0): get_whats_new for what a connection can do, get_skill for the guide to each kind of work. Removed the capability snapshot, the examples and quote workflow references, and the tool and role lists in config.
+- The skill keeps connection help, the refresh steps and the core rules (read first, explicit yes on previews, never send or confirm on your own), and tells the AI to call get_skill before new work.
+- No live business payloads queried.
+
 ## 0.14.0 — 2026-12-03
 - Refresh the CRM AI server 1.29.4–1.30.1 snapshot: 59 tools and 20 scopes; role eligibility unchanged and no new permission.
 - 1.30.0: add get_food_requirements (schedule.read): meals, delivery addresses, food notes, dietary needs, warnings and a PDF link behind CRM sign-in. It orders nothing; each order needs the person's explicit yes.

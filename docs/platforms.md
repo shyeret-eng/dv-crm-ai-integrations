@@ -45,6 +45,6 @@ Custom apps currently require a personal Google Account, age 18+, US availabilit
 Use your host's remote MCP setup with the endpoint and OAuth. Existing connections: enable newly needed permissions in DV, switch MCP off, wait about 30 seconds, then on. No Cursor configuration package is generated here. Runtime compatibility must be checked in the target client.
 
 ## Enable newly shipped features
-Follow [Edit permissions and refresh](../skills/dv-crm/references/permissions.md), then ask what's new. [Role eligibility](../skills/dv-crm/references/capabilities.md) is not proof of an enabled account/grant.
+Follow [Edit permissions and refresh](../skills/dv-crm/references/permissions.md), then ask what's new. get_whats_new shows what this connection can use now; role eligibility alone is not proof of an enabled account or grant.
 
 Try synthetic prompt patterns with an approved test record. Write/removal tests need explicit authorization for that record. Record only pass/fail and redacted errors; never commit live payloads, contacts, prices or tokens.

@@ -1,5 +1,5 @@
 # Sources
-Updated on December 3, 2026 from the CRM changelog and tool registry for MCP server 1.29.4–1.30.1. It adds get_food_requirements (schedule.read), for 59 tools and 20 scopes. Other role eligibility is carried forward from the prior production source review. No business records were queried for this update. This public repository contains descriptions, not backend source or its private history.
+Updated on December 21, 2026. Since CRM AI server 1.31.0, capabilities and workflow guides come from the CRM itself (get_whats_new and get_skill), so this hub no longer carries a tool list, role matrix or workflow references. No business records were queried for this update. This public repository contains descriptions, not backend source or its private history.
 
 Official packaging and host references reviewed during foundation work; recheck before installation because host behavior changes:
 

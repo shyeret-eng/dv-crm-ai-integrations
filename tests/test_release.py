@@ -31,6 +31,6 @@ class ReleaseTests(unittest.TestCase):
                     if name.endswith('/gemini-extension.json'):
                         self.assertNotIn('includeTools',text)
                     if name.endswith('/SKILL.md'):
-                        for safeguard in ['expectedStatus','expectedUpdatedAt','get_whats_new','explicit yes','10 minutes','seven days']:
+                        for safeguard in ['expectedUpdatedAt','get_whats_new','get_skill','explicit yes']:
                             self.assertIn(safeguard,text)
 if __name__=='__main__': unittest.main()

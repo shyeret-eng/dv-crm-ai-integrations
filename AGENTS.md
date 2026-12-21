@@ -1,5 +1,5 @@
 # Integration hub instructions
-Keep this repository thin: client setup, a canonical skill, synthetic examples, and reproducible packages. Use Dynamic Vision CRM in user-facing text.
+Keep this repository thin: client setup, a short canonical skill, synthetic examples, and reproducible packages. Do not copy CRM tools, roles or workflows here; they are served live by the CRM (get_whats_new, get_skill) and maintained in the CRM's lib/mcp/skills.ts. Use Dynamic Vision CRM in user-facing text.
 Never add credentials, tokens, real customer/personnel/event/financial records, local user paths, private app/session identifiers, backend source, or unrelated internal information. Examples must be synthetic.
 Edit canonical files, bump VERSION, regenerate with python3 scripts/release.py, and run scripts/check.py, tests, and scripts/audit_public.py. Generated packages must carry the same skill references. Do not hand-edit them.
 Discovered MCP schemas and caller permissions govern use. Preserve optimistic concurrency and the explicit two-step quote-line removal confirmation. Agents maintaining this hub never send messages, activate/confirm quotes, approve/delete tasks, or change live grants/plugins. The published skill may guide a person's own AI to approve or decline a task request through review_task_request, only after showing the preview and getting that person's yes.
